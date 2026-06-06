@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario para reportar incidentes">
+    <title>Help Desk | Reportar incidente</title>
+</head>
+<body>
+    <header>
+        <h1>Sistema de Gestión de Incidentes - Help Desk</h1>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="reportar.html" aria-current="page">Reportar Incidente</a></li>
+                <li><a href="tickets.html">Ver Tickets</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section aria-labelledby="formulario-titulo">
+            <h2 id="formulario-titulo">📝 Reportar nuevo incidente</h2>
+            <p>Complete todos los campos obligatorios (<abbr title="obligatorio">*</abbr>) para registrar su ticket.</p>
+
+            <form action="#" method="post" novalidate>
+                <fieldset>
+                    <legend>Datos del incidente</legend>
+
+                    <label for="titulo">
+                        Título del incidente <abbr title="obligatorio">*</abbr>:
+                    </label>
+                    <input type="text" id="titulo" name="titulo" required 
+                           minlength="5" maxlength="100" 
+                           placeholder="Ej: Error al iniciar sesión">
+                    <br><br>
+
+                    <label for="descripcion">
+                        Descripción detallada <abbr title="obligatorio">*</abbr>:
+                    </label>
+                    <textarea id="descripcion" name="descripcion" rows="5" cols="50" required
+                              minlength="10" maxlength="500"
+                              placeholder="Describa el problema en detalle..."></textarea>
+                    <br><br>
+
+                    <label for="prioridad">
+                        Prioridad <abbr title="obligatorio">*</abbr>:
+                    </label>
+                    <select id="prioridad" name="prioridad" required>
+                        <option value="">Seleccione una prioridad</option>
+                        <option value="baja">Baja</option>
+                        <option value="media">Media</option>
+                        <option value="alta">Alta</option>
+                        <option value="critica">Crítica</option>
+                    </select>
+                    <br><br>
+
+                    <label for="categoria">
+                        Categoría <abbr title="obligatorio">*</abbr>:
+                    </label>
+                    <select id="categoria" name="categoria" required>
+                        <option value="">Seleccione una categoría</option>
+                        <option value="hardware">Hardware</option>
+                        <option value="software">Software</option>
+                        <option value="red">Red</option>
+                        <option value="acceso">Acceso / Usuarios</option>
+                        <option value="otros">Otros</option>
+                    </select>
+                    <br><br>
+
+                    <label for="email">
+                        Correo electrónico de contacto <abbr title="obligatorio">*</abbr>:
+                    </label>
+                    <input type="email" id="email" name="email" required 
+                           placeholder="usuario@dominio.com">
+                    <br><br>
+
+                    <label for="fecha">
+                        Fecha del incidente <abbr title="obligatorio">*</abbr>:
+                    </label>
+                    <input type="date" id="fecha" name="fecha" required>
+                    <br><br>
+
+                    <input type="checkbox" id="confirmacion" required>
+                    <label for="confirmacion">
+                        Confirmo que los datos son correctos <abbr title="obligatorio">*</abbr>
+                    </label>
+                    <br><br>
+
+                    <button type="submit">🚀 Enviar reporte</button>
+                    <button type="reset">🗑️ Limpiar formulario</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>UNIVERSIDAD TÉCNICA DE MANABÍ - SISTEMA DE GESTIÓN DE INCIDENTES | HELP DESK</p>
+        <p>DANNY ENRIQUE BALLADARES CHERRES</p>
+        <hr>
+    </footer>
+</body>
+</html>
