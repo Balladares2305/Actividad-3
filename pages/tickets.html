@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Panel de control del sistema Help Desk">
+    <title>Help Desk | Dashboard</title>
+    <!-- ===== VINCULACIÓN A UI KIT ===== -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- ===== HEADER ===== -->
+        <header class="app-header">
+            <h1> Dashboard</h1>
+            <div class="user-info">
+                <span> Danny Balladares</span>
+                <div class="user-avatar">DB</div>
+                <button class="btn btn-outline btn-sm">Cerrar sesión</button>
+            </div>
+        </header>
+
+        <!-- ===== SIDEBAR ===== -->
+        <aside class="sidebar">
+            <div class="logo">Help<span>Desk</span></div>
+            <nav aria-label="Navegación principal">
+                <a href="dashboard.html" class="active">
+                    <span class="icon"></span> Dashboard
+                </a>
+                <a href="reportar.html">
+                    <span class="icon"></span> Reportar
+                </a>
+                <a href="tickets.html">
+                    <span class="icon"></span> Tickets
+                </a>
+            </nav>
+        </aside>
+
+        <!-- ===== MAIN CONTENT ===== -->
+        <main class="main-content">
+            <!-- Tarjetas de estadísticas -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="number">24</div>
+                    <div class="label">Total Tickets</div>
+                    <span class="badge badge-info">+3 esta semana</span>
+                </div>
+                <div class="stat-card">
+                    <div class="number" style="color: var(--warning);">8</div>
+                    <div class="label"> Pendientes</div>
+                    <span class="badge badge-warning">Requieren atención</span>
+                </div>
+                <div class="stat-card">
+                    <div class="number" style="color: var(--info);">12</div>
+                    <div class="label"> En Progreso</div>
+                    <span class="badge badge-info">En revisión</span>
+                </div>
+                <div class="stat-card">
+                    <div class="number" style="color: var(--success);">4</div>
+                    <div class="label">Cerrados</div>
+                    <span class="badge badge-success">Resueltos</span>
+                </div>
+            </div>
+
+            <!-- Actividad reciente -->
+            <div class="card">
+                <h3 style="margin-bottom:16px;"> Actividad reciente</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Título</th>
+                                <th>Estado</th>
+                                <th>Fecha</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>#001</strong></td>
+                                <td>Error al iniciar sesión</td>
+                                <td><span class="badge badge-warning">En revisión</span></td>
+                                <td>2025-03-15</td>
+                            </tr>
+                            <tr>
+                                <td><strong>#002</strong></td>
+                                <td>Computadora no enciende</td>
+                                <td><span class="badge badge-info">Asignado</span></td>
+                                <td>2025-03-16</td>
+                            </tr>
+                            <tr>
+                                <td><strong>#003</strong></td>
+                                <td>Lentitud en aplicación ERP</td>
+                                <td><span class="badge badge-warning">Pendiente</span></td>
+                                <td>2025-03-16</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div style="margin-top:16px; text-align:right;">
+                    <a href="tickets.html" class="btn btn-outline btn-sm">
+                        Ver todos los tickets →
+                    </a>
+                </div>
+            </div>
+        </main>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="app-footer">
+            <p>
+                <strong>UNIVERSIDAD TÉCNICA DE MANABÍ</strong> 
+                
+                  <p>SISTEMA DE GESTIÓN DE INCIDENTES | HELP DESK</p>
+            </p>
+            <p>DANNY ENRIQUE BALLADARES CHERRES</p>
+        </footer>
+    </div>
+</body>
+</html>

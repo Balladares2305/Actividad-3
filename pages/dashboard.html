@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema de gestión de incidentes Help Desk">
+    <title>Help Desk | Inicio</title>
+    <!-- ===== VINCULACIÓN A UI KIT ===== -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- ===== HEADER ===== -->
+        <header class="app-header">
+            <h1> Inicio</h1>
+            <div class="user-info">
+                <span> Danny Balladares</span>
+                <div class="user-avatar">DB</div>
+                <button class="btn btn-outline btn-sm">Cerrar sesión</button>
+            </div>
+        </header>
+
+        <!-- ===== SIDEBAR ===== -->
+        <aside class="sidebar">
+            <div class="logo">Help<span>Desk</span></div>
+            <nav aria-label="Navegación principal">
+                <a href="index.html" class="active">
+                    <span class="icon"></span> Inicio
+                </a>
+                <a href="reportar.html">
+                    <span class="icon"></span> Reportar
+                </a>
+                <a href="tickets.html">
+                    <span class="icon"></span> Tickets
+                </a>
+            </nav>
+        </aside>
+
+        <!-- ===== MAIN CONTENT ===== -->
+        <main class="main-content">
+            <!-- Logo de la Universidad -->
+            <div style="text-align: center; margin-bottom: 32px;">
+                <img src="../assets/LOO.jpg" 
+                     alt="Logo UTM" 
+                     style="max-width: 3000px; height: auto; border-radius: var(--radius);">
+            </div>
+
+            <!-- Mensaje de bienvenida -->
+            <div class="card" style="text-align: center; margin-bottom: 32px;">
+                <h1 style="font-size: 32px; margin-bottom: 8px; color: var(--primary);">
+                    Sistema de Gestión de Incidentes
+                </h1>
+                <h2 style="font-size: 22px; color: var(--text-gray); font-weight: 400; margin-bottom: 4px;">
+                    Help Desk
+                </h2>
+                <p style="font-size: 16px; color: var(--text-gray); margin-top: 8px;">
+                    <strong>Tecnologías de la Información</strong> · Desarrollo de Sistemas Informáticos
+                </p>
+                <hr style="margin: 20px auto; max-width: 100px; border: 2px solid var(--primary-light);">
+                <p style="font-size: 18px; max-width: 600px; margin: 0 auto;">
+                    Nuestro sistema permite gestionar, reportar y dar seguimiento a incidentes 
+                    técnicos de manera eficiente.
+                </p>
+            </div>
+
+            <!-- Acciones rápidas con CSS Grid -->
+            <h2 style="margin-bottom: 16px; font-size: 22px;">⚡ Acciones rápidas</h2>
+            <div class="quick-actions">
+                <article class="card action-card">
+                    <div style="font-size: 48px; text-align: center; margin-bottom: 12px;"></div>
+                    <h3 style="text-align: center; margin-bottom: 8px;">Reportar nuevo incidente</h3>
+                    <p style="text-align: center; color: var(--text-gray); margin-bottom: 16px;">
+                        Registra un problema técnico para que el equipo de soporte lo atienda.
+                    </p>
+                    <div style="text-align: center;">
+                        <a href="reportar.html" class="btn btn-primary">
+                             Reportar incidente
+                        </a>
+                    </div>
+                </article>
+
+                <article class="card action-card">
+                    <div style="font-size: 48px; text-align: center; margin-bottom: 12px;"></div>
+                    <h3 style="text-align: center; margin-bottom: 8px;">Consultar tickets</h3>
+                    <p style="text-align: center; color: var(--text-gray); margin-bottom: 16px;">
+                        Visualiza el estado y detalle de todos los tickets registrados.
+                    </p>
+                    <div style="text-align: center;">
+                        <a href="tickets.html" class="btn btn-success">
+                             Ver tickets
+                        </a>
+                    </div>
+                </article>
+
+                <article class="card action-card">
+                    <div style="font-size: 48px; text-align: center; margin-bottom: 12px;"></div>
+                    <h3 style="text-align: center; margin-bottom: 8px;">Ver dashboard</h3>
+                    <p style="text-align: center; color: var(--text-gray); margin-bottom: 16px;">
+                        Visualiza estadísticas y métricas del sistema de incidentes.
+                    </p>
+                    <div style="text-align: center;">
+                        <a href="dashboard.html" class="btn btn-outline">
+                             Ver dashboard
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Estadísticas rápidas -->
+            <div class="stats-grid" style="margin-top: 32px;">
+                <div class="stat-card">
+                    <div class="number">24</div>
+                    <div class="label">Total Tickets</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number" style="color: var(--warning);">8</div>
+                    <div class="label">Pendientes</div>
+                </div>
+                <div class="stat-card">
+                    <div class="number" style="color: var(--success);">4</div>
+                    <div class="label">Resueltos</div>
+                </div>
+            </div>
+        </main>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="app-footer">
+            <p>
+                <strong>UNIVERSIDAD TÉCNICA DE MANABÍ</strong> 
+                  <p style="line-height: 2.5;">
+                  <p>SISTEMA DE GESTIÓN DE INCIDENTES | HELP DESK</p>
+            </p>
+            <p>DANNY ENRIQUE BALLADARES CHERRES</p>
+        </footer>
+    </div>
+</body>
+</html>
